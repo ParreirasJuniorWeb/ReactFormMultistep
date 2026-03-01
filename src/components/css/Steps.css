@@ -1,0 +1,54 @@
+.steps {
+    display: flex;
+    gap: 4rem;
+    justify-content: center;
+    align-items: center;
+    max-width: 500px;
+    margin: 2rem auto 3rem auto;
+    position: relative;
+}
+
+.step::after {
+    content: '';
+    position: absolute;
+    width: 150%;
+    border-bottom: 1px solid #ccc;
+    top: 20px;
+    left: 0;
+    z-index: -1;
+}
+
+.step {
+    text-align: center;
+    background-color: #fff;
+    z-index: 1;
+    width: 120px;
+    padding: .5rem;
+    position: relative;
+
+    transition: all .5s ease-in-out;
+}
+
+.step svg {
+    font-size: 1.6rem;
+    z-index: 2;
+    margin-bottom: 0.2rem;
+    border-radius: 100%;
+    background-color: #f0f0f0;
+    width: 2rem;
+    height: 2rem;
+    padding: 0.3rem;
+    position: relative;
+
+    transition: all .5s ease-in-out;
+}
+
+.active {
+    font-weight: bold;
+    color: #4CAF50;
+    transform: scale(1.1);
+}
+
+.active > svg {
+    fill: #4CAF50;
+}

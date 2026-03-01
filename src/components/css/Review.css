@@ -1,0 +1,43 @@
+.form-control.score-container {
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: center;
+}
+
+.score-container svg {
+    font-size: 1.6rem;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+    z-index: -1;
+}
+
+.score-container svg:hover {
+    transform: scale(1.2);
+    fill: #007bff;
+}
+
+.score-container input:checked ~ svg {
+    transform: scale(1.2);
+    fill: #007bff;
+}
+
+.radio-container {
+    text-align: center;
+    position: relative;
+}
+
+.radio-container input {
+    position: absolute;
+    opacity: 0;
+    top: 5%;
+    left: 0;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.radio-container p {
+    font-style: italic;
+    font-weight: 300;
+    font-size: 0.7rem;
+    margin-top: 0.4rem;
+}

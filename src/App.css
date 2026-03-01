@@ -1,0 +1,89 @@
+.app {
+    padding: 2.2rem;
+    margin: 0 auto;
+    background-color: #f9f9f9;
+}
+
+/* Cabeçalho */
+.header {
+    text-align: center;
+    margin-bottom: 1.1rem;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #4a90e2;
+}
+
+/* Formulários */
+.form-container { 
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 1.5rem;
+    box-shadow: rgba(100, 100, 111, .2) 0px 7px 29px 0px;
+}
+
+.form-container form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.inputs-container {
+  min-height: 280px;
+}
+
+.form-control {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+}
+
+label {
+    font-weight: bold;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+input, 
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-shadow: rgba(99, 99, 99, .2) 0px 2px 8px 0px;
+}
+
+textarea {
+    resize: vertical;
+    height: 200px;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.actions button {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #4a90e2;
+    color: #fff;
+    transition: background-color 0.3s ease;
+}
+
+.actions button:hover {
+    background-color: #357ABD;
+    transform: translateY(-5px) scale(1.05);
+}
